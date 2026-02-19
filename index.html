@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universe — Three.js Solar System</title>
+  <meta name="description"
+    content="An interactive 3D solar system built with Three.js. Explore the universe with planets, stars, and nebula." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+  <canvas id="universe-canvas"></canvas>
+
+  <!-- UI Overlay -->
+  <div id="ui-overlay">
+    <div id="title-panel">
+      <h1 id="main-title">UNIVERSE</h1>
+      <p id="subtitle">Interactive Solar System</p>
+    </div>
+
+    <div id="controls-panel">
+      <div class="control-group">
+        <label for="speed-slider">Orbital Speed</label>
+        <input type="range" id="speed-slider" min="0" max="5" step="0.1" value="1" />
+        <span id="speed-value">1.0x</span>
+      </div>
+      <div class="control-group">
+        <button id="pause-btn">Pause</button>
+        <button id="reset-btn">Reset View</button>
+      </div>
+    </div>
+
+    <div id="planet-info" class="hidden">
+      <div id="planet-name"></div>
+      <div id="planet-details"></div>
+    </div>
+
+    <div id="instructions">
+      <span>Drag to rotate</span>
+      <span>Scroll to zoom</span>
+      <span>Click planet to focus</span>
+    </div>
+  </div>
+
+  <!-- Tooltip -->
+  <div id="tooltip" class="hidden"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
